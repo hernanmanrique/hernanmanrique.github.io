@@ -59,28 +59,23 @@ Intentémoslo otra vez usando Sentinel 2.
     Evolución mensual del NDVI en el Campo de Marte, agosto 2025 – septiembre 2026, a partir de imágenes Sentinel-2.
 </div>
 
-
+El GIF de arriba muestra los cambios ocurridos en el parque con mayor granularidad. El cambio de mes a mes es bastante notorio, y resulta evidente que estamos presenciando un evento de degradación del bosque.
 
 ## ¿Cómo interpretar este cambio?
 
-Los datos satelitales nos dicen *dónde* y *cuánto* cambió la vegetación, pero no *por qué*. Hay varias explicaciones posibles que valdría la pena contrastar en el terreno:
+Los datos satelitales nos dicen *dónde* y *cuánto* cambió la vegetación, pero no *por qué*. Debajo encontraoms algunas posibles explicaciones:
 
 - **Riego**: cambios en la frecuencia o en la fuente de agua para regar las áreas verdes.
-- **Uso intensivo**: eventos masivos, ferias o actividades que compactan el suelo y maltratan el césped.
 - **Obras o remodelaciones** dentro del parque.
 - **Condiciones climáticas** particulares del año.
 
-También conviene tener en cuenta algunas limitaciones. Con píxeles de 10 metros, los bordes de caminos y árboles se mezclan con el césped. Además, el NDVI de un año depende de la fecha exacta de las imágenes: en Lima, la nubosidad del invierno y la estacionalidad del riego pueden influir en los valores.
-
-Aun así, la magnitud y la extensión del cambio en 2026 sugieren algo más que ruido estadístico.
+Sería interesante poer evaluar con mayor detenimiento qué está ocurriendo en el terreno. Mezclar el análisis satelital con un estudio en el terreno sería realmente valioso para comprender qué está detrás del proceso que documentamos aquí.
 
 ## ¿Por qué importa?
 
-Lima es una de las capitales con menos área verde por habitante de América Latina, y su clima desértico hace que cada parque dependa casi por completo del riego. Espacios como el Campo de Marte cumplen funciones que van más allá de lo recreativo: regulan la temperatura, mejoran la calidad del aire y son parte de la vida cotidiana del barrio.
+Lima es una de las capitales con menos área verde por habitante de América Latina, y su clima desértico hace que cada parque dependa casi por completo del riego. Espacios como el Campo de Marte cumplen funciones que van más allá de lo recreativo: regulan la temperatura y mejoran la calidad del aire. Con el deterioro de esta área verde, estas funciones ecosistémicas se están perdiendo.
 
-Herramientas abiertas como Sentinel-2 y Google Earth Engine permiten que cualquier persona, sea investigador, periodista o vecino, pueda monitorear estos espacios de forma gratuita y sistemática.
-
-Si conoces lo que ha pasado en el Campo de Marte este año, me encantaría saberlo.
+Si conoces más sobre lo que ha pasado en el Campo de Marte este año, me encantaría saberlo.
 
 ---
 
